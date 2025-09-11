@@ -1,41 +1,106 @@
-var Name = "Abdelrahman Kotb"
-var Age = 16
-student = true
- 
-// Arithmetic Operators
- y = 15
- x = 5
- result = y + x
- result2 = y * x
- result3 = y / x
- result4 = y - x
- document.writeln(result)
- document.writeln(result2) 
- document.writeln(result3) 
- document.writeln(result4) 
- document.writeln("<br>")
- document.writeln("<br>")
- document.writeln("<br>")
- // Array
- let Fruit = ["Carrot" , "Apple" ,"Orange" ,"Peach" ,"Lorem"]
- document.writeln(Fruit[0], Fruit[4])
-  document.writeln("<br>")
- Fruit.push ("Tomato")
- document.writeln(Fruit)
-  document.writeln("<br>")
- Fruit.shift()
- document.writeln(Fruit)
-  document.writeln("<br>")
-  document.writeln("<br>")
-  document.writeln("<br>")
- // Object
- let personalDetails = {
-    Name: "Abdelrahman Kotb",
-    Age: 16,
-    Grade: 93,
-    subjects: ["English", "Arabic", "Math","Chemsitry","Physics","Spanish"]
- }
+   let budget = 1000000
+   
+   let Product_1 = {
+      Name: "Iphone",
+      Price: 100000,
+      Instock: true
+   }
+   let Product_2 = {
+      Name: "Hoodie",
+      Price: 700,
+      Instock: false
+   }
+   let Product_3 = {
+      Name: "Burger",
+      Price: 100,
+      Instock: true
+   }
+   let Products = [Product_1,Product_2,Product_3]
+   // Here is the total price
+   if (Product_1.Price > 100) {
+      document.writeln("total Price:")
+      document.writeln(Product_1.Price * 90/100)
+      document.write("<br>") 
+      document.write("<br>")
+   }else {
+      document.writeln("total Price:")
+      document.write(Product_1.Price)
+   }
 
- document.writeln(personalDetails.Name,"<br>", personalDetails.Age,"<br>", personalDetails.Grade)
- 
- isGraduted = true
+   if (Product_2.Price > 100) {
+      document.writeln("total Price:")
+      document.writeln(Product_2.Price * 90/100)
+      document.write("<br>")
+      document.write("<br>")
+   } else {
+      document.writeln("total Price:")
+      document.write(Product_2.Price)
+   }
+
+   if (Product_3.Price > 100) {
+      document.writeln("total Price:")
+      document.writeln(Product_3.Price * 90/100)
+   } else {
+      document.writeln("total Price:")
+      document.write(Product_3.Price)
+      document.write("<br>")
+      document.write("<br>")
+      document.write("<br>")
+   }
+   //Here is thing about stock
+   if (Product_1.Instock == true) {
+      document.write("You can order the product.")
+      document.write("<br>")
+      document.write("<br>")
+   } else {
+      document.write("It is't available.")
+   }
+
+   if (Product_2.Instock == true ) {
+      document.write("You can order the product.")
+      document.write("<br>")
+      document.write("<br>")
+   } else {
+      document.write("It is't available.")
+      document.write("<br>")   
+      document.write("<br>")
+   }
+
+   if (Product_3.Instock == true) {
+      document.write("You can order the product.")
+      document.write("<br>")   
+      document.write("<br>")
+   } else {
+   document.write("It is't available.")
+   }
+   //Here is thing about stock
+   if (1000 > budget > 500 ) {
+      document.write("Low budget")
+      document.write("<br>")   
+      document.write("<br>")
+   }  else if ( 1000 > budget > 700) {
+    document.write("Medium budget")
+      document.write("<br>")   
+      document.write("<br>")
+   } else if (budget > 100000) {
+      document.write("High budget")
+      document.write("<br>")   
+      document.write("<br>")
+   }
+   //Here is about the switch
+   let Elec = 1
+   
+   switch(Elec) {
+   case 1:
+      document.write("Take care of warranty!")
+      break
+   case 2:
+      document.write("Check size before buying!")
+      break
+   case 3:
+      document.write("Consume before expiry!")
+   break
+   default:
+      document.write("Unknown category")
+   break
+   }
